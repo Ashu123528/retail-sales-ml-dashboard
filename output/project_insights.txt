@@ -1,0 +1,84 @@
+
+================================================================================
+  RETAIL SALES ANALYSIS — INSIGHTS & SUMMARY REPORT
+  Generated: 23 March 2026  05:42 AM
+================================================================================
+
+DATASET OVERVIEW
+  File          : retail_sales_dataset.csv
+  Records       : 1,000 transactions  |  Columns: 13
+  Date Range    : Jan 2023 to Jan 2024
+  Categories    : Beauty, Clothing, Electronics
+  Genders       : Male, Female
+  Missing Values: 0  |  Duplicates: 0  (post cleaning)
+
+KEY METRICS
+  Total Revenue          : Rs 456,000
+  Average Order Value    : Rs 456.00
+  Unique Customers       : 1,000
+  Avg Qty / Transaction  : 2.51
+  Price Range            : Rs 25 — Rs 500
+
+================================================================================
+  3 ACTIONABLE BUSINESS INSIGHTS
+================================================================================
+
+INSIGHT 1 — Electronics Dominates at 34.4% of Revenue
+  Electronics and Clothing together contribute ~66% of all revenue.
+  Beauty lags behind despite having comparable transaction volume.
+
+  ACTION ITEMS:
+    * Increase inventory depth in Electronics & Clothing before Q4 (Oct-Dec)
+    * Launch cross-category bundles: Electronics + Accessories
+    * Run targeted discount campaigns for Beauty to close the revenue gap
+    * Set up automated restock alerts for top-selling SKUs
+
+INSIGHT 2 — Age Group 36-50 is the Highest-Value Segment (30.6% Revenue)
+  The 26-50 age band generates the largest share of total revenue.
+  The 51+ segment is underserved despite having purchasing power.
+
+  ACTION ITEMS:
+    * Design loyalty programmes targeting the 26-50 bracket
+    * Launch premium product lines for this age band
+    * Create age-friendly UX and curated collections for 51+
+    * Run retargeting ads segmented by age on social platforms
+
+INSIGHT 3 — Quantity is the Strongest Revenue Driver (corr = 0.374)
+  Quantity has the highest correlation with Total Amount among all features.
+  Price per Unit is secondary. Age alone is a weak predictor.
+
+  ACTION ITEMS:
+    * Implement tiered "Buy More Save More" pricing (Buy 3 get 10% off)
+    * Add "Frequently Bought Together" product suggestions at checkout
+    * Offer bulk-buy subscription plans for repeat customers
+    * Set quarterly targets around Avg Qty per transaction (current: 2.5)
+
+================================================================================
+  MACHINE LEARNING RESULTS
+================================================================================
+
+  Features  : Age, Quantity, Price per Unit
+  Target    : Total Amount
+  Split     : 80% Train / 20% Test  |  random_state=42
+
+  Linear Regression      R2=0.8569   MAE=Rs173   RMSE=Rs205
+  Random Forest          R2=1.0000   MAE=Rs0   RMSE=Rs0
+
+  Best Model : Random Forest  (R2 = 1.0000)
+  Interpretation: Model explains 100.0% of variance in sales.
+  Average prediction error (MAE): Rs 0 per transaction.
+
+================================================================================
+  OUTPUT FILES SAVED TO output/ FOLDER
+================================================================================
+
+  chart1_eda_overview.png        — 5-panel EDA dashboard
+  chart2_category_gender.png     — Revenue by category & gender breakdown
+  chart3_correlation_scatter.png — Correlation heatmap + price vs amount scatter
+  chart4_model_comparison.png    — R2 / MAE / RMSE model comparison bars
+  chart5_model_insights.png      — Actual vs Predicted + sensitivity analysis
+  project_insights.txt           — This file (insights + summary)
+
+================================================================================
+  Retail Sales Intelligence | Data Science Project
+================================================================================
